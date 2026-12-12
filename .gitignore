@@ -1,0 +1,48 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python & virtual environments
+.ragvenv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+
+# Frontend / Node / Vite
+node_modules/
+dist/
+.vite/
+*.local
+
+# Runtime data, vector DB, OCR cache & artifacts
+data/*
+!data/.gitkeep
+vector_db/*
+!vector_db/.gitkeep
+storage/
+tmp/
+output/
+reports/
+.ocr-cache/
+**/.ocr-cache/
+Release-*/
+*.pdf
+*.sqlite3
+*.sqlite
+*.db
+*.log
+
+# Legacy & IDE configs
+.streamlit/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
